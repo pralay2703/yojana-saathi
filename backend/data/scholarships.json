@@ -1,0 +1,296 @@
+[
+  {
+    "id": "mahadbt-ebc-shahu-maharaj",
+    "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (EBC)",
+    "department": "Directorate of Technical Education / Directorate of Higher Education, Government of Maharashtra",
+    "eligibility_conditions": "Applicant must be a domicile of Maharashtra admitted through centralized CAP / approved admission process to recognized degree, diploma, or postgraduate courses. Not applicable to management/institute-level quota seats.",
+    "income_limit": 800000,
+    "income_limit_note": "Annual family income up to ₹8,00,000.",
+    "course_restrictions": "Approved post-matric professional and non-professional diploma, undergraduate, and postgraduate courses in Maharashtra (CAP / regular merit admission required for professional courses).",
+    "category_restrictions": [
+      "General / Open",
+      "EWS",
+      "SEBC"
+    ],
+    "benefits": "Reimbursement of 50% to 100% of approved Tuition Fee and Examination Fee as per Maharashtra Government norms for course and gender/category.",
+    "required_documents": [
+      "Maharashtra Domicile Certificate",
+      "Annual Family Income Certificate issued by Tehsildar",
+      "CAP Allotment Letter (for professional courses) and Admission Fee Receipt",
+      "Previous Qualifying Exam Marksheet (SSC / HSC / Last Year)",
+      "College Bonafide Certificate",
+      "Aadhaar-seeded Bank Account Passbook"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-panjabrao-deshmukh-hostel",
+    "name": "Dr. Panjabrao Deshmukh Vasatigruh Nirvah Bhatta Yojna",
+    "department": "Directorate of Technical Education / Directorate of Higher Education, Government of Maharashtra",
+    "eligibility_conditions": "Maharashtra domicile student admitted through CAP round to Government, Government-Aided, or recognized Private professional courses and staying in a hostel or rented accommodation away from home town. Enhanced benefit applies to children of registered marginal farmers (Alpabhudharak) or registered labourers.",
+    "income_limit": 800000,
+    "income_limit_note": "Annual family income up to ₹8,00,000 (or registered marginal farmer / registered labourer certificate).",
+    "course_restrictions": "Approved professional degree and diploma courses (Engineering, Medical, Pharmacy, Agriculture, Management, MCA, etc.).",
+    "category_restrictions": [
+      "General / Open",
+      "EWS",
+      "SEBC"
+    ],
+    "benefits": "Annual hostel / living maintenance allowance credited via Aadhaar DBT (amount varies by city tier and whether parent is a registered marginal farmer/labourer or within ₹8,00,000 income slab).",
+    "required_documents": [
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Income Certificate OR Registered Marginal Farmer (Alpabhudharak) / Registered Labourer Certificate",
+      "Hostel Warden Certificate OR Registered Rent Agreement / Non-availability of Government Hostel Certificate",
+      "CAP Allotment Letter and Current Year Fee Receipt",
+      "Previous Exam Marksheet"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-sc-post-matric",
+    "name": "Government of India Post-Matric Scholarship (SC)",
+    "department": "Social Justice and Special Assistance Department, Government of Maharashtra",
+    "eligibility_conditions": "Applicant must belong to Scheduled Caste (SC) or Navbouddha category, hold Maharashtra domicile, have passed SSC (Class 10), and be enrolled in a recognized post-matric course (Class 11 to Postgraduation).",
+    "income_limit": 250000,
+    "income_limit_note": "Annual family income up to ₹2,50,000.",
+    "course_restrictions": "All recognized post-matriculation courses from Class 11, ITI, Diploma, Undergraduate, to Postgraduate levels.",
+    "category_restrictions": [
+      "SC"
+    ],
+    "benefits": "Reimbursement of compulsory Tuition Fee, Examination Fee, and monthly academic maintenance allowance via Aadhaar DBT.",
+    "required_documents": [
+      "Caste Certificate issued by competent authority in Maharashtra",
+      "Caste Validity Certificate (mandatory for professional courses)",
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Annual Family Income Certificate",
+      "SSC and Previous Year Marksheets",
+      "College Bonafide Certificate and Current Fee Receipt",
+      "School/College Leaving Certificate (TC)"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-sc-freeship",
+    "name": "Post-Matric Tuition Fee and Examination Fee (Freeship - SC)",
+    "department": "Social Justice and Special Assistance Department, Government of Maharashtra",
+    "eligibility_conditions": "For Scheduled Caste (SC) / Navbouddha students domiciled in Maharashtra whose annual family income exceeds ₹2,50,000, studying in recognized post-matric or professional courses (CAP admission required for private unaided professional colleges).",
+    "income_limit": null,
+    "income_limit_note": "Applicable when annual family income is above ₹2,50,000 (no upper income ceiling).",
+    "course_restrictions": "Approved post-matric, degree, diploma, and postgraduate courses in Government, Government-Aided, and CAP-admitted Private institutions.",
+    "category_restrictions": [
+      "SC"
+    ],
+    "benefits": "Reimbursement of approved Tuition Fee and Examination Fee (no maintenance allowance component).",
+    "required_documents": [
+      "Caste Certificate and Caste Validity Certificate (for professional courses)",
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Annual Family Income Certificate",
+      "CAP Allotment Letter (for professional courses) and Fee Receipt",
+      "Previous Year Marksheet and Bonafide Certificate"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-st-post-matric",
+    "name": "Post-Matric Scholarship Scheme (Government of India - ST)",
+    "department": "Tribal Development Department, Government of Maharashtra",
+    "eligibility_conditions": "Applicant must belong to Scheduled Tribe (ST) category, hold Maharashtra domicile, and study in a recognized post-matric course after Class 10.",
+    "income_limit": 250000,
+    "income_limit_note": "Annual family income up to ₹2,50,000.",
+    "course_restrictions": "Recognized post-matriculation courses (Class 11–12, ITI, Polytechnic Diploma, Undergraduate, Postgraduate, Professional courses).",
+    "category_restrictions": [
+      "ST"
+    ],
+    "benefits": "Reimbursement of approved Tuition Fee, Exam Fee, and maintenance allowance transferred directly to Aadhaar-seeded bank account.",
+    "required_documents": [
+      "Scheduled Tribe Caste Certificate",
+      "Tribe Validity Certificate (mandatory for professional courses)",
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Annual Family Income Certificate",
+      "Previous Qualifying Exam Marksheet",
+      "Institution Bonafide Certificate and Admission/Fee Receipt"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-st-freeship",
+    "name": "Tuition Fee and Exam Fee for Tribal Students (Freeship - ST)",
+    "department": "Tribal Development Department, Government of Maharashtra",
+    "eligibility_conditions": "For Scheduled Tribe (ST) students domiciled in Maharashtra whose annual family income exceeds ₹2,50,000 and who are enrolled in approved post-matric or professional courses.",
+    "income_limit": null,
+    "income_limit_note": "Applicable when annual family income is above ₹2,50,000 (no upper income ceiling).",
+    "course_restrictions": "Recognized post-matric, degree, diploma, and postgraduate courses (CAP admission required for private unaided professional courses).",
+    "category_restrictions": [
+      "ST"
+    ],
+    "benefits": "Reimbursement of approved Tuition Fee and Examination Fee.",
+    "required_documents": [
+      "Scheduled Tribe Caste Certificate and Tribe Validity Certificate",
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Annual Family Income Certificate",
+      "CAP Allotment Letter (if applicable), Fee Receipt, and Previous Marksheet"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-obc-vjnt-sbc-post-matric",
+    "name": "Post-Matric Scholarship to OBC, VJNT and SBC Students",
+    "department": "OBC, SEBC, VJNT and SBC Welfare Department, Government of Maharashtra",
+    "eligibility_conditions": "Maharashtra domicile students belonging to OBC, VJNT/NT, or SBC categories studying in Government, Government-Aided, or CAP-admitted approved post-matric courses with Non-Creamy Layer status.",
+    "income_limit": 150000,
+    "income_limit_note": "Not confirmed across all sub-schemes (typically ₹1,00,000 to ₹1,50,000 for maintenance scholarship; verify exact sub-scheme limit on MahaDBT).",
+    "course_restrictions": "Approved Class 11–12, ITI, Diploma, Undergraduate, and Postgraduate courses (CAP admission required for professional courses).",
+    "category_restrictions": [
+      "OBC",
+      "VJNT / NT",
+      "SBC"
+    ],
+    "benefits": "Tuition Fee and Examination Fee reimbursement (50% to 100% per category/course norms; 100% for VJNT/SBC in eligible courses, 50% for OBC in private unaided professional courses) plus maintenance allowance.",
+    "required_documents": [
+      "Caste Certificate (OBC / VJNT / NT / SBC)",
+      "Valid Non-Creamy Layer (NCL) Certificate",
+      "Caste Validity Certificate (for professional courses)",
+      "Tehsildar Annual Family Income Certificate",
+      "Maharashtra Domicile Certificate",
+      "Previous Exam Marksheet, CAP Allotment (if applicable), and Fee Receipt"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-obc-vjnt-sbc-freeship",
+    "name": "Tuition Fees and Examination Fees to OBC, VJNT and SBC Students (Freeship)",
+    "department": "OBC, SEBC, VJNT and SBC Welfare Department, Government of Maharashtra",
+    "eligibility_conditions": "Maharashtra domicile students belonging to OBC, VJNT/NT, or SBC categories holding a valid Non-Creamy Layer certificate and admitted through CAP/merit to approved post-matric or professional courses.",
+    "income_limit": 800000,
+    "income_limit_note": "Annual family income up to ₹8,00,000.",
+    "course_restrictions": "Approved post-matric degree, diploma, and postgraduate courses (CAP round mandatory for professional courses in private unaided colleges).",
+    "category_restrictions": [
+      "OBC",
+      "VJNT / NT",
+      "SBC"
+    ],
+    "benefits": "Reimbursement of 50% to 100% of approved Tuition Fee and Examination Fee per Maharashtra Government department rules.",
+    "required_documents": [
+      "Caste Certificate and Non-Creamy Layer (NCL) Certificate",
+      "Caste Validity Certificate (for professional courses)",
+      "Tehsildar Annual Family Income Certificate (up to ₹8,00,000)",
+      "Maharashtra Domicile Certificate",
+      "CAP Allotment Letter, Current Year Fee Receipt, and Previous Marksheet"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "mahadbt-state-minority",
+    "name": "State Minority Scholarship Part II (Higher and Professional Education)",
+    "department": "Minority Development Department, Government of Maharashtra",
+    "eligibility_conditions": "Maharashtra domicile student belonging to notified minority communities (Muslim, Buddhist, Christian, Sikh, Parsi, Jain, Jews) pursuing recognized technical, professional, or higher education courses.",
+    "income_limit": 800000,
+    "income_limit_note": "Annual family income up to ₹8,00,000.",
+    "course_restrictions": "Recognized post-HSC degree, diploma, and postgraduate professional/higher education courses.",
+    "category_restrictions": [
+      "Minority"
+    ],
+    "benefits": "Annual scholarship towards Tuition and Examination Fees subject to Maharashtra Minority Development Department ceiling norms.",
+    "required_documents": [
+      "Minority Community Declaration / Religious Minority Certificate or Leaving Certificate mentioning religion",
+      "Maharashtra Domicile Certificate",
+      "Tehsildar Annual Family Income Certificate",
+      "Previous Year Marksheet",
+      "College Bonafide Certificate and Current Fee Receipt",
+      "Aadhaar-seeded Bank Account Details"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "source_url": "https://mahadbt2.maharashtra.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "nsp-central-sector-college",
+    "name": "Central Sector Scheme of Scholarships for College and University Students",
+    "department": "Department of Higher Education, Ministry of Education, Government of India",
+    "eligibility_conditions": "Students who scored above the 80th percentile of successful candidates in Class 12 board examinations and are pursuing regular (non-correspondence) undergraduate or postgraduate degree courses in AICTE/UGC/regulatory-recognized institutions; must not be receiving any other scholarship.",
+    "income_limit": 450000,
+    "income_limit_note": "Annual parental/family income up to ₹4,50,000.",
+    "course_restrictions": "Regular Undergraduate and Postgraduate degree courses only (not applicable to Class 11–12, ITI, or Polytechnic Diploma courses).",
+    "category_restrictions": [
+      "General / Open",
+      "OBC",
+      "SC",
+      "ST",
+      "VJNT / NT",
+      "SBC",
+      "SEBC",
+      "EWS",
+      "Minority"
+    ],
+    "benefits": "Annual fixed scholarship transferred via DBT through National Scholarship Portal (subject to annual renewal marks and 75% attendance rules).",
+    "required_documents": [
+      "NSP One-Time Registration (OTR) with Aadhaar",
+      "Class 12 Board Marksheet",
+      "Annual Family Income Certificate issued by competent state authority",
+      "Caste / Category Certificate (if claiming reservation slot)",
+      "Institution Bonafide Verification on NSP",
+      "Aadhaar-seeded Bank Account in Student's Name"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified_date": "2026-12-19"
+  },
+  {
+    "id": "nsp-disability-post-matric",
+    "name": "Post-Matric Scholarship for Students with Disabilities",
+    "department": "Department of Empowerment of Persons with Disabilities (DEPwD), Government of India",
+    "eligibility_conditions": "Indian citizen with benchmark disability of 40% or more (certified UDID / Disability Certificate) studying in recognized Class 11–12, ITI, Diploma, Undergraduate, or Postgraduate courses.",
+    "income_limit": 250000,
+    "income_limit_note": "Annual parental/guardian income up to ₹2,50,000.",
+    "course_restrictions": "Recognized post-matriculation courses from Class 11 up to Master's degree / Diploma / ITI.",
+    "category_restrictions": [
+      "General / Open",
+      "OBC",
+      "SC",
+      "ST",
+      "VJNT / NT",
+      "SBC",
+      "SEBC",
+      "EWS",
+      "Minority"
+    ],
+    "benefits": "Maintenance allowance, book grant, disability allowance, and tuition fee reimbursement up to DEPwD ceiling via Aadhaar DBT.",
+    "required_documents": [
+      "UDID Card / Benchmark Disability Certificate (40% or more)",
+      "NSP One-Time Registration (OTR) and Aadhaar",
+      "Annual Family Income Certificate",
+      "Previous Qualifying Exam Marksheet",
+      "Tuition Fee Receipt and Institution Bonafide Verification"
+    ],
+    "application_deadline": "Not confirmed",
+    "official_application_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified_date": "2026-12-19"
+  }
+]

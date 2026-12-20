@@ -1,0 +1,42 @@
+# Version control & metadata
+.git
+.gitignore
+README.md
+*.md
+
+# Secrets & environment files (never bake into image; inject at runtime on Cloud Run)
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Python virtual environments, caches & tests
+backend/.venv
+backend/venv
+backend/env
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache
+backend/tests
+
+# Node dependencies & local build outputs (rebuilt cleanly inside Stage 1)
+frontend/node_modules
+**/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/tests
+*.local
+
+# IDE, OS & logs
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*.log
